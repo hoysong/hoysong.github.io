@@ -1,3 +1,52 @@
 @use "./variables.scss" as *;
 
 // put your custom CSS here!
+
+.portfolio-projects {
+  .project_card {
+    margin: 1.25rem 0;
+    padding: 1.25rem;
+    border: 1px solid var(--lightgray);
+    border-radius: 10px;
+    background: var(--light);
+
+    h2 {
+      margin: 0 0 0.75rem;
+    }
+
+    ul {
+      margin-bottom: 0;
+      padding-left: 1.5rem;
+    }
+
+    li + li {
+      margin-top: 0.5rem;
+    }
+  }
+
+  .project_name {
+    color: var(--secondary);
+    overflow-wrap: anywhere;
+  }
+
+  .project_simple_explain {
+    margin: 0.75rem 0;
+    color: var(--darkgray);
+  }
+
+  .project_preview {
+    display: block;
+    width: min(100%, 640px);
+    height: auto;
+    margin: 1rem 0;
+    border-radius: 6px;
+    background: #000;
+    object-fit: contain;
+  }
+
+  @media (max-width: 600px) {
+    .project_card {
+      padding: 1rem;
+    }
+  }
+}
